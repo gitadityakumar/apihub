@@ -45,7 +45,7 @@
     "express-validator": "^7.3.2",
     "jsonwebtoken": "^9.0.3",
     "mailgen": "^2.0.36",
-    "mongoose": "^9.11.4",
+    "mongoose": "^9.12.2",
     "mongoose-aggregate-paginate-v2": "^1.1.5",
     "morgan": "^1.12.1",
     "multer": "^2.5.0",
@@ -73,6 +73,12 @@
     "prettier": "^3.9.10"
   },
   "resolutions": {
-    "minimatch": "^11.0.1"
+    "css-what": "^8.1.0",
+    "engine.io": "^6.6.13",
+    "minimatch": "^11.0.10",
+    "mongodb": "^7.9.0",
+    "semver": "^7.8.6",
+    "**/make-dir/semver": "^6.3.2",
+    "ws": "^8.23.0"
   }
 }
